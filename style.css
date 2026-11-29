@@ -6,8 +6,8 @@ body{
 a{
     text-decoration: none;
     color: inherit;
+    
 }
-
 
 .NavBar{
     z-index: 999;
@@ -75,8 +75,6 @@ a{
     transform: translateY(-3px);
 }
 
-
-
 .BannerPhoto{
      
   
@@ -143,7 +141,6 @@ a{
   font-style: normal;
 }
 
-
 .LogoTxt{
     display: flex ;
     justify-content: center;
@@ -156,7 +153,6 @@ a{
     
      
 }
-
 
 .AboutUs{
     justify-content: center ;
@@ -190,57 +186,112 @@ text-align: center
     text-spacing-trim: normal;
 
 }
-.Menu{
-display: block;
-    margin-top: 1rem ;
-    box-shadow: 2px 2px 2px 2px;
-    background-color: #F8F6F4;
-}
-    
-.MenuBox{
-    display: grid;
-    background-color: white;
-    grid-template-columns: repeat(auto-fit, minmax(255px,1fr));
-    gap:  10px;
 
-}
 .Divide{
    border-top: 1px solid #101726;
-
-   
 }
-.Card{
-    align-items: top;
-    justify-content: center;
-    display: flex;
+
+.Menu {
+    padding: 4rem 1.5rem;
+    background-color: #F8F6F4;
+}
+
+.MenuHeader {
     text-align: center;
-    margin-top: 1.2rem;
-    padding-top: 2rem;
-    border:#CAC3BD solid 0.3px ;
-    margin-left: 25px;
-    margin-right: 25px;
-    border-radius: 8px;
-    background-color: #101726;
-    
-
-}
-.Card:hover{
-    transform: scale(1.2);
-    
-}
-.Texty{
-}
-.nazov{
-    font-size: 2.3rem;
+    max-width: 600px;
+    margin: 0 auto 2.5rem auto;
 }
 
+.Menu .Nadpis {
+    color: #101726;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+}
 
+.MenuSubtitle {
+    color: #5A6270;
+    font-size: 1.05rem;
+    line-height: 1.5;
+}
+
+.MenuList {
+    max-width: 780px;
+    margin: 0 auto;
+    background-color: #FFFFFF;
+    border: 1px solid #E5DFD9;
+    border-radius: 16px;
+    padding: 0.5rem 2rem;
+    box-shadow: 0 4px 20px rgba(16, 23, 38, 0.05);
+}
+
+.MenuItem {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1.5rem;
+    padding: 1.35rem 0;
+    border-bottom: 1px solid #EFECE8;
+    transition: transform 0.15s ease;
+}
+
+.MenuItem:last-child {
+    border-bottom: none;
+}
+
+.MenuItem:hover {
+    transform: translateX(4px);
+}
+
+.DishTitle {
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: #101726;
+    margin-bottom: 0.25rem;
+}
+
+.DishDesc {
+    font-size: 0.95rem;
+    color: #5A6270;
+    line-height: 1.45;
+    margin-bottom: 0.35rem;
+}
+
+.DishMeta {
+    font-size: 0.8rem;
+    color: #8A817C;
+}
+
+.DishPrice {
+    font-size: 1.25rem;
+    font-weight: 800;
+    color: #8F4439;
+    white-space: nowrap;
+}
+
+.Toast{
+    bottom: 5px;
+    border-radius: 99999px;
+    margin: auto;
+    background-color: rgb(128 128 128 / 0.8);
+    width: 20rem;
+    height: 120px;
+    position:sticky;
+    bottom: 10px;
+    display: flex;
+    justify-content: center;
+
+}
 
 @media(max-width: 1024px){
     .AboutUs{
         
     }
-    .LogoTxt{
+    .CTAbtn{
+        display: inline-block;
+        width: 15rem;
+
+    }
+    .LogoTxt{   
         font-size: 4rem
 
     }
@@ -250,8 +301,4 @@ display: block;
     #About{
         font-size: 2rem;
     }
-    .MenuBox{
-        grid-template-columns: repeat(auto-fit, minmax(125px,1fr));
-    }
-    
 }
