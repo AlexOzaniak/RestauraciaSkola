@@ -32,7 +32,7 @@ a{
     }
 }
 .Logo{
-    height: 120px;
+    height: 110px;
     object-fit: cover;
     width: auto;
     
@@ -322,7 +322,7 @@ text-align: center
 display: grid;
   
     min-height: 250px;
-   grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+   grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
    gap: 1rem;
    padding: 1.5 rem;
 
@@ -347,6 +347,29 @@ display: grid;
 .FoodName{
     font-size: 2rem;
     text-align: center;
+
+}
+.Reviews{
+    min-height: 40vh;
+    background-color: #101726;
+    gap: 14px;
+  display: grid;
+    grid-template-columns: repeat(4,1fr);
+    
+}
+.ReviewCard{
+    justify-content: space-between;
+    border-radius: 23px;
+    height: 35vh;
+    width: 20rem;
+    padding: 2rem;
+    gap: 14px;
+    background-color: #5A6270;
+    display: grid;
+}
+.Texts{
+    display: flex;
+    flex-direction: column;
 
 }
 
@@ -390,4 +413,5 @@ display: grid;
         font-size: larger;
         
     }
+
 }
