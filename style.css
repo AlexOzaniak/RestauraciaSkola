@@ -9,6 +9,7 @@ a{
     
 }
 
+
 .NavBar{
     z-index: 999;
     position:sticky;
@@ -85,7 +86,7 @@ a{
     overflow: hidden;
 
  
-}
+}                       
 .FotografiaUvod{
     
   
@@ -274,14 +275,22 @@ text-align: center
     justify-content: center;
     align-items: center;
     gap: 10px;
+    
 }
 .ToastRefBtn{
+    font-size: large;
+    font-weight: 500;
     font-size: 1.1rem;
     color: #101726;
 
 }
 #ToastCTA{
     color: #612B23;
+    
+    
+}
+.ToastRefBtn:hover{
+    transform: translateY(-3px);
 }
 
 .DishPrice {
@@ -291,22 +300,60 @@ text-align: center
     white-space: nowrap;
 }
 
+
+
 .Toast{
     bottom: 5px;
     border-radius: 99999px;
     margin: auto;
     background-color: rgb(128 128 128 / 0.8);
-    width: 20rem;
+    width: 22rem;
     height: 5.5rem;
     position:sticky;
     bottom: 10px;
-    display: flex;
+    display: none;
     justify-content: center;
 
 }
+.MenuContainer{
+    display: grid;
+}
+.MenuGrid {
+display: grid;
+  
+    min-height: 250px;
+   grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+   gap: 1rem;
+   padding: 1.5 rem;
+
+
+}
+.MenuCard{
+    display: flex ;
+    flex-direction: column;
+    height: 300px;
+    justify-content: center;
+    padding: auto;
+    align-items: center;
+    
+}
+.FoodPhoto{
+    max-width: 140px;
+    object-fit: cover;
+    max-height: 220px;
+    justify-content: center;
+    align-items: center;
+}
+.FoodName{
+    font-size: 2rem;
+    text-align: center;
+
+}
+
 
 @media(max-width: 1024px){
     .AboutUs{
+        /* skibidi*/
         
     }
     .CTAbtn{
@@ -317,6 +364,9 @@ text-align: center
     .LogoTxt{   
         font-size: 4rem
 
+    }
+    .Toast{
+        display: flex;
     }
     .NavBar{
         display: none;
